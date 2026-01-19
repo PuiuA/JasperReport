@@ -1,0 +1,112 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="holidaysreport2" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="9f3635aa-85fc-4a2d-a9b0-ef98de5e2c11">
+    <property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+    <style name="Table_TH" mode="Opaque" backcolor="#FFF8DC">
+        <box>
+            <pen lineWidth="0.5" lineColor="#000000"/>
+            <topPen lineWidth="0.5" lineColor="#000000"/>
+            <leftPen lineWidth="0.5" lineColor="#000000"/>
+            <bottomPen lineWidth="0.5" lineColor="#000000"/>
+            <rightPen lineWidth="0.5" lineColor="#000000"/>
+        </box>
+    </style>
+    <style name="Table_CH" mode="Opaque" backcolor="#FFF2BF">
+        <box>
+            <pen lineWidth="0.5" lineColor="#000000"/>
+            <topPen lineWidth="0.5" lineColor="#000000"/>
+            <leftPen lineWidth="0.5" lineColor="#000000"/>
+            <bottomPen lineWidth="0.5" lineColor="#000000"/>
+            <rightPen lineWidth="0.5" lineColor="#000000"/>
+        </box>
+    </style>
+    <style name="Table_TD" mode="Opaque" backcolor="#FFFFFF">
+        <box>
+            <pen lineWidth="0.5" lineColor="#000000"/>
+            <topPen lineWidth="0.5" lineColor="#000000"/>
+            <leftPen lineWidth="0.5" lineColor="#000000"/>
+            <bottomPen lineWidth="0.5" lineColor="#000000"/>
+            <rightPen lineWidth="0.5" lineColor="#000000"/>
+        </box>
+    </style>
+    <dataset name="Dataset" uuid="376dc0a3-2af2-42d8-8b5f-fa27721f9ab0">
+        <query language="sql"><![CDATA[]]></query>
+        <field name="country" class="java.lang.String"/>
+        <field name="date" class="java.lang.String"/>
+        <field name="name" class="java.lang.String"/>
+    </dataset>
+    <parameter name="holidaysDataBeanCollection" class="net.sf.jasperreports.engine.data.JRBeanCollectionDataSource"/>
+    <parameter name="holidaysMapCollection" class="net.sf.jasperreports.engine.data.JRMapCollectionDataSource"/>
+    <parameter name="holidaysCollection" class="java.util.Collection"/>
+    <parameter name="holidaysResultSet" class="net.sf.jasperreports.engine.JRResultSetDataSource"/>
+    <query language="sql"><![CDATA[]]></query>
+    <field name="country" class="java.lang.String"/>
+    <field name="name" class="java.lang.String"/>
+    <field name="date" class="java.lang.String"/>
+    <background height="91" splitType="Stretch"/>
+    <pageHeader height="38" splitType="Stretch">
+        <element kind="staticText" uuid="7e0ee6e4-ba3a-49ad-9ea9-1795c302b092" x="0" y="4" width="100" height="30" fontSize="16.0">
+            <text><![CDATA[Holidays]]></text>
+        </element>
+    </pageHeader>
+    <columnHeader height="30" splitType="Stretch"/>
+    <detail>
+        <band height="80" splitType="Stretch">
+            <element kind="component" uuid="ea0738b9-96ce-4f60-8948-40f45ec73fcb" x="10" y="-30" width="270" height="60">
+                <component kind="table">
+                    <datasetRun uuid="11649e97-b17b-4bfd-b3f9-6fffd9c1dd3b" subDataset="Dataset">
+                        <dataSourceExpression><![CDATA[$P{holidaysResultSet}]]></dataSourceExpression>
+                    </datasetRun>
+                    <column kind="single" uuid="5083971c-c840-443b-b783-7291822de508" width="90">
+                        <columnHeader height="30" rowSpan="1" style="Table_CH">
+                            <element kind="staticText" uuid="bf4482dc-dd78-40e8-b723-6ccc17c7f304" x="0" y="0" width="90" height="30" vTextAlign="Middle" style="Table_CH">
+                                <text><![CDATA[country]]></text>
+                            </element>
+                            <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                        </columnHeader>
+                        <detailCell height="30" style="Table_TD">
+                            <element kind="textField" uuid="05b9b7ef-b3ed-4fe5-90fd-230e71f56405" x="0" y="0" width="90" height="30" vTextAlign="Middle">
+                                <expression><![CDATA[$F{country}]]></expression>
+                            </element>
+                        </detailCell>
+                        <property name="com.jaspersoft.studio.components.table.model.column.name" value="Column1"/>
+                    </column>
+                    <column kind="single" uuid="4e38268b-0c0d-4fbb-b559-7195755090e9" width="90">
+                        <columnHeader height="30" rowSpan="1" style="Table_CH">
+                            <element kind="staticText" uuid="38e1e618-2ed4-4fc7-b063-9fb1b5c50c8c" x="0" y="0" width="90" height="30" vTextAlign="Middle" style="Table_CH">
+                                <text><![CDATA[name]]></text>
+                            </element>
+                            <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                        </columnHeader>
+                        <detailCell height="30" style="Table_TD">
+                            <element kind="textField" uuid="cff05986-41ca-47d6-859d-37cab4be1488" x="0" y="0" width="90" height="30" vTextAlign="Middle">
+                                <expression><![CDATA[$F{name}]]></expression>
+                            </element>
+                        </detailCell>
+                        <property name="com.jaspersoft.studio.components.table.model.column.name" value="Column2"/>
+                    </column>
+                    <column kind="single" uuid="3fa5870b-2983-4df0-8ca7-8730018affaf" width="90">
+                        <columnHeader height="30" rowSpan="1" style="Table_CH">
+                            <element kind="staticText" uuid="55010ca1-617f-4e2f-9323-5e341d1ed0fe" x="0" y="0" width="90" height="30" vTextAlign="Middle" style="Table_CH">
+                                <text><![CDATA[date]]></text>
+                            </element>
+                            <property name="com.jaspersoft.studio.unit.width" value="px"/>
+                        </columnHeader>
+                        <detailCell height="30" style="Table_TD">
+                            <element kind="textField" uuid="b6e2e7eb-4f2a-4432-a0ef-fde3185b0012" x="0" y="0" width="90" height="30" vTextAlign="Middle">
+                                <expression><![CDATA[$F{date}]]></expression>
+                            </element>
+                        </detailCell>
+                        <property name="com.jaspersoft.studio.components.table.model.column.name" value="Column3"/>
+                    </column>
+                </component>
+                <property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
+                <property name="com.jaspersoft.studio.table.style.table_header" value="Table_TH"/>
+                <property name="com.jaspersoft.studio.table.style.column_header" value="Table_CH"/>
+                <property name="com.jaspersoft.studio.table.style.detail" value="Table_TD"/>
+            </element>
+        </band>
+    </detail>
+    <columnFooter height="60" splitType="Stretch"/>
+    <pageFooter height="54" splitType="Stretch"/>
+    <summary height="42" splitType="Stretch"/>
+</jasperReport>

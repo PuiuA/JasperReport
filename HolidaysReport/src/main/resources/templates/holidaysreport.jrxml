@@ -1,0 +1,128 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="holidaysreport" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="af0f04db-e0c3-4447-957e-29f449be66e8" titleNewPage="true">
+    <property name="com.jaspersoft.studio.data.defaultdataadapter" value="XMLDataAdapter"/>
+    <parameter name="JRBeanCollection" class="net.sf.jasperreports.engine.data.JRBeanCollectionDataSource"/>
+    <query language="xPath"><![CDATA[Year-2021/holydays]]></query>
+    <field name="COUNTRY" class="java.lang.String">
+        <description><![CDATA[COUNTRY]]></description>
+        <property name="net.sf.jasperreports.xpath.field.expression" value="COUNTRY"/>
+    </field>
+    <field name="NAME" class="java.lang.String">
+        <description><![CDATA[NAME]]></description>
+        <property name="net.sf.jasperreports.xpath.field.expression" value="NAME"/>
+    </field>
+    <field name="DATE" class="java.lang.String">
+        <description><![CDATA[DATE]]></description>
+        <property name="net.sf.jasperreports.xpath.field.expression" value="DATE"/>
+    </field>
+    <field name="country" class="java.lang.String"/>
+    <field name="date" class="java.lang.String"/>
+    <field name="name" class="java.lang.String"/>
+    <sortField name="date"/>
+    <group name="country">
+        <expression><![CDATA[$F{country}]]></expression>
+    </group>
+    <group name="name">
+        <expression><![CDATA[$F{name}]]></expression>
+    </group>
+    <group name="date">
+        <expression><![CDATA[$F{date}]]></expression>
+    </group>
+    <background splitType="Stretch"/>
+    <title height="30">
+        <element kind="staticText" uuid="5a1a050b-4cc1-404a-b3a9-ce1b9e55dbeb" x="20" y="0" width="180" height="30" fontName="Arial Black" fontSize="19.0">
+            <text><![CDATA[Holidays Report]]></text>
+        </element>
+    </title>
+    <pageHeader height="29" splitType="Stretch">
+        <element kind="staticText" uuid="d2abe7b3-4113-449f-a625-d7c932a38d56" x="0" y="1" width="70" height="20" fontSize="12.0" bold="true">
+            <text><![CDATA[Holidays]]></text>
+            <property name="com.jaspersoft.studio.unit.width" value="px"/>
+        </element>
+    </pageHeader>
+    <columnHeader height="30" splitType="Stretch">
+        <element kind="staticText" uuid="82b02f9f-37b0-484c-ae0a-c42cbb12e8c6" mode="Opaque" x="0" y="0" width="185" height="30" backcolor="rgba(154, 187, 227, 0.5686275)" markup="styled" fontSize="10.0" hTextAlign="Left" vTextAlign="Middle">
+            <paragraph firstLineIndent="5"/>
+            <text><![CDATA[country]]></text>
+            <property name="com.jaspersoft.studio.spreadsheet.connectionID" value="585f59e4-e7b4-4a24-a371-99a415b4d188"/>
+            <property name="com.jaspersoft.studio.unit.firstLineIndent" value="px"/>
+            <box topPadding="0" leftPadding="0" bottomPadding="0" rightPadding="0">
+                <pen lineColor="#030303"/>
+                <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+            </box>
+        </element>
+        <element kind="staticText" uuid="3ef87e8a-3c1d-417f-95d1-14d66859c9db" mode="Opaque" x="185" y="0" width="185" height="30" backcolor="rgba(154, 187, 227, 0.5686275)" markup="styled" fontSize="10.0" hTextAlign="Left" vTextAlign="Middle">
+            <paragraph firstLineIndent="5"/>
+            <text><![CDATA[name]]></text>
+            <property name="com.jaspersoft.studio.spreadsheet.connectionID" value="bef8395d-12ca-4d39-92e1-d54f08cd28ed"/>
+            <property name="com.jaspersoft.studio.unit.firstLineIndent" value="px"/>
+            <box topPadding="0" leftPadding="0" bottomPadding="0" rightPadding="0">
+                <pen lineColor="#030303"/>
+                <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+            </box>
+        </element>
+        <element kind="staticText" uuid="96c3f93d-3451-4d7b-8e4c-86c06abb3076" mode="Opaque" x="370" y="0" width="185" height="30" backcolor="rgba(154, 187, 227, 0.5686275)" markup="styled" fontSize="10.0" hTextAlign="Left" vTextAlign="Middle">
+            <paragraph firstLineIndent="5"/>
+            <text><![CDATA[date]]></text>
+            <property name="com.jaspersoft.studio.spreadsheet.connectionID" value="3ca460d0-3ebe-4c59-80a6-8af688b028d3"/>
+            <property name="com.jaspersoft.studio.unit.firstLineIndent" value="px"/>
+            <box topPadding="0" leftPadding="0" bottomPadding="0" rightPadding="0">
+                <pen lineColor="#030303"/>
+                <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+            </box>
+        </element>
+    </columnHeader>
+    <detail>
+        <band height="30" splitType="Stretch">
+            <element kind="textField" uuid="be2d37da-9eec-44ef-add8-019dae00a5a1" x="0" y="0" width="185" height="30" linkType="None" linkTarget="Self" vTextAlign="Middle">
+                <paragraph lineSpacing="Single" lineSpacingSize="3.0" firstLineIndent="5"/>
+                <expression><![CDATA[$F{country}.equals("Italia") ? "ITA" : "MDA"]]></expression>
+                <property name="com.jaspersoft.studio.spreadsheet.connectionID" value="585f59e4-e7b4-4a24-a371-99a415b4d188"/>
+                <property name="com.jaspersoft.studio.unit.firstLineIndent" value="px"/>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+            </element>
+            <element kind="textField" uuid="da9f5ea7-c95b-4b4b-90b7-cc1595856319" x="185" y="0" width="185" height="30" linkTarget="Self" vTextAlign="Middle">
+                <paragraph lineSpacing="Single" lineSpacingSize="3.0" firstLineIndent="5"/>
+                <expression><![CDATA[  $F{name}]]></expression>
+                <property name="com.jaspersoft.studio.spreadsheet.connectionID" value="bef8395d-12ca-4d39-92e1-d54f08cd28ed"/>
+                <property name="com.jaspersoft.studio.unit.firstLineIndent" value="px"/>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+            </element>
+            <element kind="textField" uuid="4449b50d-6ddc-4be1-8aeb-7713b8555b70" x="370" y="0" width="185" height="30" linkTarget="Self" vTextAlign="Middle">
+                <paragraph lineSpacing="Single" lineSpacingSize="3.0" firstLineIndent="5"/>
+                <expression><![CDATA[  $F{date}]]></expression>
+                <property name="com.jaspersoft.studio.spreadsheet.connectionID" value="3ca460d0-3ebe-4c59-80a6-8af688b028d3"/>
+                <property name="com.jaspersoft.studio.unit.firstLineIndent" value="px"/>
+                <box>
+                    <topPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <leftPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <bottomPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                    <rightPen lineWidth="1.0" lineStyle="Solid" lineColor="#000000"/>
+                </box>
+            </element>
+        </band>
+    </detail>
+    <columnFooter height="42" splitType="Stretch">
+        <property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.FreeLayout"/>
+    </columnFooter>
+    <summary height="44"/>
+</jasperReport>
